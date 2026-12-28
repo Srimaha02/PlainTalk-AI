@@ -10,6 +10,10 @@ Paste a college circular, official notice, policy, or other complex text and get
 
 [Try PlainTalk AI](https://plain-talk-ai-ten.vercel.app)
 
+## Preview
+
+![PlainTalk AI Screenshot](./screenshot.png)
+
 ## Features
 
 - **Simple Explanations:** Converts complex text into easy-to-understand language.
@@ -132,3 +136,4 @@ PlainTalk AI is designed to improve document understanding, not replace official
 ---
 
 **Built with curiosity and a goal to make complicated information easier to understand.**
+
